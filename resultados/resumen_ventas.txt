@@ -18,3 +18,5 @@ Ventas por mes:
   2024-10: $140600
   2024-11: $62700
   2024-12: $138650
+
+Análisis revisado y validado por P3.
