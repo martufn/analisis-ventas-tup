@@ -13,7 +13,6 @@ datos/: archivos con los datos utilizados en el análisis.
 scripts/: archivos de código utilizados para procesar y analizar la información.
 resultados/: archivos con los resultados obtenidos durante el trabajo.
 Tecnologías y herramientas
-Python
 Git y GitHub
 Objetivos de aprendizaje
 Organizar y trabajar con conjuntos de datos.
